@@ -1,0 +1,5 @@
+{
+  "name": "GLM - Gas Town Workspace",
+  "description": "A workspace manager for coordinating multiple Claude Code agents with git-backed state persistence.",
+  "requestFramePermissions": []
+}
